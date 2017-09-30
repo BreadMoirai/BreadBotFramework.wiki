@@ -1,0 +1,1 @@
+Follow this tutorial [HERE](https://github.com/DV8FromTheWorld/JDA/wiki/3%29-Getting-Started)
