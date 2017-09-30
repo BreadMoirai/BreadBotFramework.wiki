@@ -1,3 +1,3 @@
-# [Setup](https://github.com/DV8FromTheWorld/JDA/wiki/3%29-Getting-Stated).
+# [Setup](https://github.com/DV8FromTheWorld/JDA/wiki/3%29-Getting-Started)
 
 Then see 
