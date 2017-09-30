@@ -1,4 +1,4 @@
 # Welcome to the BreadBotFramework Wiki
-This project serves as a Command Framework for Discord Bots. This library used on top of the [Java Discord API (JDA) library.](https://github.com/DV8FromTheWorld/JDA/).
+This project serves as a Command Framework for Discord Bots. This library used on top of the [Java Discord API (JDA) library](https://github.com/DV8FromTheWorld/JDA/).
 
 ## [Getting Started](https://github.com/BreadMoirai/BreadBotFramework/wiki/Getting-Started)
