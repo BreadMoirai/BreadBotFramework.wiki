@@ -1,1 +1,1 @@
-sdf
+# (Getting Started with JDA)[https://github.com/DV8FromTheWorld/JDA/wiki/3)-Getting-Started]
