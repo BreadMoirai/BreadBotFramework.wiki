@@ -14,6 +14,7 @@ BreadBotClient client = builder.buildInterfaced();
 
 JDA jda = new JDABuilder()
     ...
-    .setEventManager(client.getEventManager()) //this is how the builder associates with JDA
+    .setEventManager(client.getEventManager()) 
+       //this is how the builder associates with JDA
     .buildAsync();
 ```
