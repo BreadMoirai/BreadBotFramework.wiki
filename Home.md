@@ -7,5 +7,6 @@
 This project serves as a Command Framework for Discord Bots. This library used on top of the [Java Discord API (JDA) library](https://github.com/DV8FromTheWorld/JDA/).
 
 ### [Setup][1]
+[Setup][1]
 
 ### [Getting Started][2]
