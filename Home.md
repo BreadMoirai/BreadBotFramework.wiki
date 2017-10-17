@@ -6,4 +6,4 @@ This project serves as a Command Framework for Discord Bots. This library used o
 
 ### [Setup](https://github.com/BreadMoirai/BreadBotFramework/wiki/Setup)
 
-### [Getting Started](https://github.com/BreadMoirai/BreadBotFramework/wiki/Getting_Started)
+### [Getting Started](https://github.com/BreadMoirai/BreadBotFramework/wiki/Getting-Started)
