@@ -7,7 +7,7 @@
 BreadBotClientBuilder builder = new BreadBotClientBuilder();
 
 //adding the command
-builder.addCommand("ping", event -> event.reply("pong"));
+builder.addCommand(event -> event.reply("pong"), command -> command.setKeys("ping"));
 
 //building the command client
 BreadBotClient client = builder.build();
