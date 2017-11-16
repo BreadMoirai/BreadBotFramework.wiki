@@ -14,7 +14,40 @@ BreadBotClient client = builder.buildInterfaced();
 
 JDA jda = new JDABuilder()
     ...
-    .setEventManager(client.getEventManager()) 
+    .addListener(client)
        //this is how the builder associates with JDA
     .buildAsync();
+```
+
+## Let's do it again but different
+```java
+public class PingPong {
+   
+    @MainCommand
+    public void ping(CommandEvent event) {
+       event.reply("pong");
+    }
+
+}
+```
+```
+BreadBotClientBuilder builder = new BreadBotClientBuilder();
+builder.addCommand(PingPong.class)
+...
+```
+## One more time another way
+```java
+public class PingPong {
+
+    @MainCommand
+    public String ping() {
+        return "pong";
+    }
+
+}
+```
+```
+BreadBotClientBuilder builder = new BreadBotClientBuilder();
+builder.addCommand(PingPong.class)
+...
 ```
