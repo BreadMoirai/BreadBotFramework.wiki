@@ -1,6 +1,8 @@
-
-
-
+## Adding Commands with a Consumer
+Commands can be created from a `Consumer<CommandEvent>`.
+```java
+builder.addCommand(event -> event.reply("123"), command -> command.setKeys("test"));
+```
 There is also `addCommand()`
 ```java
 builder.addCommand(event -> event.reply("123"), command -> command.setKeys("test"));
