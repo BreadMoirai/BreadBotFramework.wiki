@@ -11,6 +11,7 @@ public class TestCommand {
         return "123";
     }
 }
+```
 ```java
 builder.addCommand(event -> event.reply("123"), command -> command.setKeys("test"));
 ```
