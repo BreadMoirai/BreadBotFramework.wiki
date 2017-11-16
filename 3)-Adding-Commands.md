@@ -26,13 +26,13 @@ builder.addCommand(TestCommand::new)
 ```
 The supplier will be invoked once to set the default values of builder and invoked again each time the command is called.
 
-### Adding Commands with an 'Object'
+### Adding Commands with an `Object`
 Commands can be registered with an Object. The difference here is that the Object is reused each time the command is called.
 ```java
 builder.addCommand(new TestCommand());
 ```
 
-## addCommand vs CreateCommand
+## `addCommand()` vs `CreateCommand()`
 Both methods will inspect the passed object to set default values of the Command.
 `createCommand()` returns the `CommandHandleBuilder` while `addCommand()` returns the `BreadBotClientBuilder` for chaining. 
 `addCommand()` has overloaded methods which allow a `Consumer` to be passed as the 2nd parameter to configure the builder.
@@ -44,4 +44,22 @@ CommandHandleBuilder command = builder.createCommand(event -> event.reply("123")
 command.setKeys("test");
 ```
 
+## Multiple Commands
+One class can contain multiple commands.
+```java
+public class TestCommands {
+   
+    @Command
+    public String test1() {
+        return "1";
+    }
 
+    @Command
+    public String test2() {
+        return "2";
+    }
+
+}
+```
+When the following is invoked `builder.addCommand(TestCommands.class)` 2 commands will be created with keys `"test1"` and `"test2"` respectively. If the 'addCommand()' method is passed a Consumer to configure the builder, the Consumer will be applied to both commands. 
+The `TestCommands.class` cannot be created with `createCommand()`. It must be passed to `createCommands()` which returns a `List<CommandHandleBuilder>` for each command in the class.
