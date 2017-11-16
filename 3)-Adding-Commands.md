@@ -68,7 +68,7 @@ public class TestCommands {
 ```
 When the following is invoked `builder.addCommand(TestCommands.class)` 2 commands will be created with keys `"test1"` and `"test2"` respectively. If the 'addCommand()' method is passed a Consumer to configure the builder, the Consumer will be applied to both commands. 
 
-The `TestCommands.class` cannot be created with `createCommand()`. It must be passed to `createCommands()` which returns a `List<CommandHandleBuilder>` that contains command in the class.
+The `TestCommands.class` cannot be created with `createCommand()`. It must be passed to `createCommands()` which returns a `List<CommandHandleBuilder>` that contains each command in the class.
 
 ## SubCommands
 
