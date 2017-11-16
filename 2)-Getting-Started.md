@@ -10,7 +10,7 @@ BreadBotClientBuilder builder = new BreadBotClientBuilder();
 builder.addCommand("ping", event -> event.reply("pong"));
 
 //building the client
-BreadBotClient client = builder.buildInterfaced();
+BreadBotClient client = builder.build();
 
 JDA jda = new JDABuilder()
     ...
