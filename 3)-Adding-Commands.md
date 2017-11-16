@@ -19,6 +19,11 @@ builder.addCommand(TestCommand.class);
 ```
 Here we register a command using it's class. In order to create a command from a class, It must be public and there should be a public method that is annotated with `@MainCommand` or `@Command`. There also needs to be a public no-args constructor that the Client can use to instantiate the class. The class must be a concrete class and cannot be Abstract or an Interface.
 
+Note that each time the command is called by a user, the class is instantiated each time. If you would like to only use 1 instance of the class, you can either [register the command with an object](https://github.com/BreadMoirai/BreadBotFramework/wiki/3)-Adding-Commands#adding-commands-with-an-object). or set the persistence field of the commandbuilder to `true` 
+```java
+builder.createCommand(Test.class).setPersistent(true);
+```
+
 ### Adding Commands with a `Supplier`
 Commands can also be registered with a Supplier.
 ```java
