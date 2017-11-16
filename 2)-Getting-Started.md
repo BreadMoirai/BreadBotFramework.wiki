@@ -1,7 +1,7 @@
 [1]: <https://github.com/DV8FromTheWorld/JDA/wiki/3)-Getting-Started>
 # [Getting Started with JDA][1]
 
-## Creating a basic Ping-Pong bot
+### Creating a basic Ping-Pong bot
 ```java
 //creating the builder
 BreadBotClientBuilder builder = new BreadBotClientBuilder();
@@ -18,7 +18,7 @@ JDA jda = new JDABuilder()
     .buildAsync();
 ```
 It is important to add the BreadBotClient to JDA as an EventListener
-## Let's do it again but different
+### Let's do it again but different
 ```java
 public class PingPong {
    
@@ -34,7 +34,7 @@ BreadBotClientBuilder builder = new BreadBotClientBuilder();
 builder.addCommand(PingPong.class)
 ...
 ```
-## One more time another way
+### One more time another way
 ```java
 public class PingPong {
 
@@ -50,3 +50,4 @@ BreadBotClientBuilder builder = new BreadBotClientBuilder();
 builder.addCommand(PingPong.class)
 ...
 ```
+
