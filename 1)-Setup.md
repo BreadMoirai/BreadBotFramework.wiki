@@ -1,3 +1,6 @@
+[bintrayImage]: https://api.bintray.com/packages/breadmoirai/maven/breadbot-framework/images/download.svg
+[bintrayLink]: https://bintray.com/breadmoirai/maven/BreadBotFramework/_latestVersion
+
 ## [Setup JDA](https://github.com/DV8FromTheWorld/JDA/wiki/2%29-Setup)
 ## Setup BreadBot-Framework
 Then add this to the `build.gradle` under dependencies.
