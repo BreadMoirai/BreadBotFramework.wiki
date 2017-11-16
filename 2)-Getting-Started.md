@@ -15,10 +15,9 @@ BreadBotClient client = builder.buildInterfaced();
 JDA jda = new JDABuilder()
     ...
     .addListener(client)
-       //this is how the builder associates with JDA
     .buildAsync();
 ```
-
+It is important to add the BreadBotClient to JDA as an EventListener
 ## Let's do it again but different
 ```java
 public class PingPong {
