@@ -123,5 +123,12 @@ public class MyCommand {
    
 }
 ```
+The class above results in the following.
+| Input              | Output |
+|--------------------|--------|
+| !main              | 1      |
+| !main sub          | 2      |
+| !main isub         | A      |
+| !main isub isubsub | B      |
 
 
