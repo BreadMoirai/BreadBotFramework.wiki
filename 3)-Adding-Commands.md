@@ -124,6 +124,7 @@ public class MyCommand {
 }
 ```
 The class above results in the following.
+
 | Input              | Output |
 |--------------------|--------|
 | !main              | 1      |
