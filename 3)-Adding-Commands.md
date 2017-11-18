@@ -93,5 +93,35 @@ public class MyCommand {
 
 }
 ```
+### Nested SubCommands
+```java
+public class MyCommand {
+    
+    @MainCommand
+    public String main() {
+        return "1";
+    }
+
+    @Command
+    public String sub() {
+        return "2";
+    }
+
+    public class InnerCommand {
+    
+        @MainCommand
+        public String isub() {
+            return "A";
+        }
+
+        @Command
+        public String isubsub() {
+            return "B";
+        }
+
+    }
+   
+}
+```
 
 
