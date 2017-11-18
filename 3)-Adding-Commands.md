@@ -73,8 +73,25 @@ The `TestCommands.class` cannot be created with `createCommand()`. It must be pa
 ## SubCommands
 Sub commands may be created like so:
 ```java
-command = builder.createCommand(event -> event.reply("main")).setKeys("1");
-subcommand = command.createCommand(event -> event.reply("sub")).setKeys("2");
+command = builder.createCommand(event -> event.reply("1")).setKeys("main");
+subcommand = command.createCommand(event -> event.reply("2")).setKeys("sub");
 ```
-Where an input of `"!1"` would produce `"main"` and `"!1 2"`, `"sub"`.
+Where an input of `"!main"` would produce `"1"` and `"!main sub"`, `"2"`.
 To achieve this behavior in a class, one method must be marked as `@MainCommand` and other methods marked with `@Command` as sub-commands.
+```java
+public class MyCommand {
+    
+    @MainCommand
+    public String main() {
+        return "1";
+    }
+
+    @Command
+    public String sub() {
+        return "2";
+    }
+
+}
+```
+
+
