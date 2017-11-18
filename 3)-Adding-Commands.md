@@ -77,3 +77,4 @@ command = builder.createCommand(event -> event.reply("main")).setKeys("1");
 subcommand = command.createCommand(event -> event.reply("sub")).setKeys("2");
 ```
 Where an input of `"!1"` would produce `"main"` and `"!1 2"`, `"sub"`.
+To achieve this behavior in a class, one method must be marked as `@MainCommand` and other methods marked with `@Command` as sub-commands.
