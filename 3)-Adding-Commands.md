@@ -71,4 +71,9 @@ When the following is invoked `builder.addCommand(TestCommands.class)` 2 command
 The `TestCommands.class` cannot be created with `createCommand()`. It must be passed to `createCommands()` which returns a `List<CommandHandleBuilder>` that contains each command in the class.
 
 ## SubCommands
-
+Sub commands may be created like so:
+```java
+command = builder.createCommand(event -> event.reply("main")).setKeys("1");
+subcommand = command.createCommand(event -> event.reply("sub")).setKeys("2");
+```
+Where an input of `"!1"` would produce `"main"` and `"!1 2"`, `"sub"`.
