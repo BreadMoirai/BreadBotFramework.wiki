@@ -132,4 +132,4 @@ The class above results in the following.
 | !main isub         | A      |
 | !main isub isubsub | B      |
 
-The inner class must be 'public' and may be `static` or `non-static`. If the inner class does not require an instance of the enclosing class, `static` is preferred.
+The inner class must be `public` and may be `static` or `non-static`. If the inner class does not require an instance of the enclosing class, `static` is preferred.
