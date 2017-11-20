@@ -1,4 +1,5 @@
-* 
+* [@MainCommand](https://github.com/BreadMoirai/BreadBotFramework/wiki/8)-Default-Values#command-maincommand)
+* [@Command](https://github.com/BreadMoirai/BreadBotFramework/wiki/8)-Default-Values#command-maincommand)
 ### @Command, @MainCommand
 
 
