@@ -4,6 +4,15 @@
 * [@Group](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#group)
 * [@Description](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#description)
 * [@RequiredParameters](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#requiredparameters)
+
+* [@Flags](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#flags)
+* [@HandleAbsentArgument](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
+* [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
+* [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
+* [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
+* [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
+* [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
+* [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
 * [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
 * [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
 ### @Command, @MainCommand
