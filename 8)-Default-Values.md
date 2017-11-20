@@ -1,3 +1,7 @@
+* 
+### @Command, @MainCommand
+
+
 | Annotation | Fields | Target | Default Value | Function |
 |-----------------------|---------------|-------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
 | `@Command` `@MainCommand` | String[] keys | Method | Method name | `command.setKeys(annotation.value())` |
