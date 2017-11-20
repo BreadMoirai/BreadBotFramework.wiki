@@ -8,10 +8,15 @@
 * [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
 ### @Command, @MainCommand
 Field: `String[] keys`
-Target: Method
-Default Value: Name of Method
-Function: `command.setKeys(annotation.value())`
 
+Target: Method
+
+Default Value: Name of Method
+
+Function: 
+```java
+command.setKeys(annotation.value());
+```
 ### @Name
 Field: `String name`
 Target: Method
