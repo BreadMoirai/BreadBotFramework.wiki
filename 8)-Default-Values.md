@@ -10,10 +10,8 @@
 **Field:** `String[] keys`  
 **Target:** Method  
 **Default Value:** Name of Method  
-**Function:**   
-```java
-command.setKeys(annotation.value());
-```
+**Function:** `command.setKeys(annotation.value());`
+
 ### @Name
 Field: `String name`  
 Target: Method  
