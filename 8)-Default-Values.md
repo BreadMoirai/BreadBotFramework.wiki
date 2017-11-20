@@ -1,6 +1,9 @@
 * [@MainCommand](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#command-maincommand)
 * [@Command](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#command-maincommand)
 * [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
+* [@Group](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#group)
+* [@Description](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#description)
+* [@RequiredParameters](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#requiredparameters)
 * [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
 * [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
 ### @Command, @MainCommand
@@ -9,29 +12,34 @@ Target: Method
 Default Value: Name of Method
 Function: `command.setKeys(annotation.value())`
 
-###
-Field: 
-Target: 
-Default Value: 
-Function: 
+### @Name
+Field: `String name`
+Target: Method
+Default Value: Name of Method 
+Function: `command.setName(annotation.value())`
 
-###
-Field: 
-Target: 
-Default Value: 
-Function: 
+### @Group
+Field: `String group`
+Target: Package, Class, Method
+Default Value: Package name; If the class is in a package that is named `"command(s)"`, it will be set to the name of its package's enclosing package.
+Function: `command.setGroup(annotation.value())`
 
-###
-Field: 
-Target: 
-Default Value: 
-Function: 
+### Description
+Field: `String group`
+Target: Method
+Default Value: `null`
+Function: `command.setDescription(annotation.value())`
 
-###
-Field: 
-Target: 
-Default Value: 
+### @RequiredParameters
+Field: `int[] indices`
+Target: Method
+Default Value: `{}`
 Function: 
+```java
+for (int i : annotation.value()) {
+    command.configureParameter(i, param -> param.setRequired(true));
+}
+```
 
 ###
 Field: 
