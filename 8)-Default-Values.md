@@ -13,28 +13,28 @@
 **Function:** `command.setKeys(annotation.value());`
 
 ### @Name
-Field: `String name`  
-Target: Method  
-Default Value: Name of Method   
-Function: `command.setName(annotation.value())`  
+**Field:** `String name`  
+**Target:** Method  
+**Default Value:** Name of Method   
+**Function:** `command.setName(annotation.value())`  
 
 ### @Group
-Field: `String group`  
-Target: Package, Class, Method  
-Default Value: Package name; If the class is in a package that is named `"command(s)"`, it will be set to the name of its package's enclosing package.  
-Function: `command.setGroup(annotation.value())`  
+**Field:** `String group`  
+**Target:** Package, Class, Method  
+**Default Value:** Package name; If the class is in a package that is named `"command(s)"`, it will be set to the name of its package's enclosing package.  
+**Function:** `command.setGroup(annotation.value())`  
 
 ### Description
-Field: `String group`  
-Target: Method  
-Default Value: `null`  
-Function: `command.setDescription(annotation.value())`  
+**Field:** `String group`  
+**Target:** Method  
+**Default Value:** `null`  
+**Function:** `command.setDescription(annotation.value())`  
 
 ### @RequiredParameters
-Field: `int[] indices`  
-Target: Method  
-Default Value: `{}`   
-Function:   
+**Field:** `int[] indices`  
+**Target:** Method  
+**Default Value:** `{}`   
+**Function:**   
 ```java 
 for (int i : annotation.value()) {
     command.configureParameter(i, param -> param.setRequired(true));
@@ -42,34 +42,34 @@ for (int i : annotation.value()) {
 ```
 
 ###
-Field:   
-Target:   
-Default Value:   
-Function:    
+**Field:**   
+**Target:**   
+**Default Value:**   
+**Function:**    
 
 ###
-Field: 
-Target: 
-Default Value: 
-Function: 
+**Field:** 
+**Target:** 
+**Default Value:** 
+**Function:** 
 
 ###
-Field: 
-Target: 
-Default Value: 
-Function: 
+**Field:** 
+**Target:** 
+**Default Value:** 
+**Function:** 
 
 ###
-Field: 
-Target: 
-Default Value: 
-Function: 
+**Field:** 
+**Target:** 
+**Default Value:** 
+**Function:** 
 
 ###
-Field: 
-Target: 
-Default Value: 
-Function: 
+**Field:** 
+**Target:** 
+**Default Value:** 
+**Function:** 
 
 | Annotation | Fields | Target | Default Value | Function |
 |-----------------------|---------------|-------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
