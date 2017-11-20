@@ -1,7 +1,67 @@
 * [@MainCommand](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#command-maincommand)
 * [@Command](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#command-maincommand)
+* [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
+* [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
+* [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
 ### @Command, @MainCommand
+Field: `String[] keys`
+Target: Method
+Default Value: Name of Method
+Function: `command.setKeys(annotation.value())`
 
+###
+Field: 
+Target: 
+Default Value: 
+Function: 
+
+###
+Field: 
+Target: 
+Default Value: 
+Function: 
+
+###
+Field: 
+Target: 
+Default Value: 
+Function: 
+
+###
+Field: 
+Target: 
+Default Value: 
+Function: 
+
+###
+Field: 
+Target: 
+Default Value: 
+Function: 
+
+###
+Field: 
+Target: 
+Default Value: 
+Function: 
+
+###
+Field: 
+Target: 
+Default Value: 
+Function: 
+
+###
+Field: 
+Target: 
+Default Value: 
+Function: 
+
+###
+Field: 
+Target: 
+Default Value: 
+Function: 
 
 | Annotation | Fields | Target | Default Value | Function |
 |-----------------------|---------------|-------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
