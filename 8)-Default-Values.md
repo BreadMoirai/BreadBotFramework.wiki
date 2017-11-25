@@ -42,7 +42,7 @@
 ### @RequiredParameters
 **Field:** `int[] indices`  
 **Target:** Method  
-**Default Value:** `{}` 
+**Default Value:** `{}`  
 **Function:**   
 ```java 
 for (int i : annotation.value()) {
