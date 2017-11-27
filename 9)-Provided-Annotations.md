@@ -7,15 +7,15 @@ This page provides a list of annotations that have been pre-defined. Note that t
 - [@Description](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations#description)  
 - [@RequiredParameters](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations#requiredparameters)  
 - [@Delimiter](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations#delimiter)
-- [@Flags](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations#flags)
 - [@HandleAbsentArgument](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations#name)
+- [@Flags](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations#flags)
 - [@Contiguous](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations#contiguous)
-- [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
-- [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
-- [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
-- [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
-- [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
-- [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#name)
+- [@Index](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#index)
+- [@MatchRegex](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#matchregex)
+- [@RegisterArgumentMapper](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#registerargumentmapper)
+- [@Required](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#required)
+- [@Type](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#type)
+- [@Width](https://github.com/BreadMoirai/BreadBotFramework/wiki/8\)-Default-Values#width)
 ### @Command, @MainCommand
 **Field:** `String[] keys`  
 **Target:** Method  
@@ -34,7 +34,7 @@ This page provides a list of annotations that have been pre-defined. Note that t
 **Default Value:** Package name; If the class is in a package that is named `"command(s)"`, it will be set to the name of its package's enclosing package.  
 **Function:** `command.setGroup(annotation.value())`  
 
-### Description
+### @Description
 **Field:** `String group`  
 **Target:** Method  
 **Default Value:** `null`  
@@ -51,7 +51,7 @@ for (int i : annotation.value()) {
 }
 ```
 
-###  
+### @Delimiter
 **Field:**   
 **Target:**   
 **Default Value:**   
