@@ -1,4 +1,4 @@
-This page provides a list of annotations that have been pre-defined. Note that the behavior for any of these annotations can be overridden. For the code used to add the annotations, [see here](https://github.com/BreadMoirai/BreadBotFramework/blob/master/src/main/java/com/github/breadmoirai/breadbot/framework/defaults)
+This page provides a list of annotations that have been pre-defined. Note that the behavior for any of these annotations can be overridden. For the code used to add the annotations, [see here].(https://github.com/BreadMoirai/BreadBotFramework/blob/master/src/main/java/com/github/breadmoirai/breadbot/framework/defaults)
 
 - [@MainCommand](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations#command-maincommand)  
 - [@Command](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations#command-maincommand)  
