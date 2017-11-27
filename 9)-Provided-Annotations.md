@@ -26,19 +26,19 @@ This page provides a list of annotations that have been pre-defined. Note that t
 **Field:** `String name`  
 **Target:** Method  
 **Default Value:** Name of Method   
-**Function:** `command.setName(annotation.value())`  
+**Function:** [CommandHandleBuilder#setName(String name)](https://breadmoirai.github.io/BreadBotFramework/com/github/breadmoirai/breadbot/framework/CommandHandleBuilder.html#setName-java.lang.String-)  
 
 ### @Group
 **Field:** `String group`  
 **Target:** Package, Class, Method  
 **Default Value:** Package name; If the class is in a package that is named `"command(s)"`, it will be set to the name of its package's enclosing package.  
-**Function:** `command.setGroup(annotation.value())`  
+**Function:** [CommandHandleBuilder#setGroup(String group)](https://breadmoirai.github.io/BreadBotFramework/com/github/breadmoirai/breadbot/framework/CommandHandleBuilder.html#setGroup-java.lang.String-)  
 
 ### @Description
 **Field:** `String group`  
 **Target:** Method  
 **Default Value:** `null`  
-**Function:** `command.setDescription(annotation.value())`  
+**Function:** [CommandHandleBuilder#setDescription(String description)](https://breadmoirai.github.io/BreadBotFramework/com/github/breadmoirai/breadbot/framework/CommandHandleBuilder.html#setDescription-java.lang.String-) 
 
 ### @RequiredParameters
 **Field:** `int[] indices`  
@@ -46,10 +46,15 @@ This page provides a list of annotations that have been pre-defined. Note that t
 **Default Value:** `{}`  
 **Function:**   
 ```java 
-for (int i : annotation.value()) {
+for (int i : annotation.indices()) {
     command.configureParameter(i, param -> param.setRequired(true));
 }
 ```
+<pre>
+for (int i : annotation.indices()) {
+    [command](https://breadmoirai.github.io/BreadBotFramework/com/github/breadmoirai/breadbot/framework/CommandHandleBuilder.html)
+}
+</pre>
 
 ### @Delimiter
 **Field:** `String regex`; `int limit = 0`
