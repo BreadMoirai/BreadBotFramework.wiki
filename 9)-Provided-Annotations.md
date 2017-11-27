@@ -50,11 +50,6 @@ for (int i : annotation.indices()) {
     command.configureParameter(i, param -> param.setRequired(true));
 }
 ```
-<pre>
-for (int i : annotation.indices()) {
-    [command](https://breadmoirai.github.io/BreadBotFramework/com/github/breadmoirai/breadbot/framework/CommandHandleBuilder.html)
-}
-</pre>
 
 ### @Delimiter
 **Field:** `String regex`; `int limit = 0`
