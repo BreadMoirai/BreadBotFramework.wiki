@@ -57,25 +57,55 @@ for (int i : annotation.value()) {
 **Default Value:**   
 **Function:**    
 
-###
+### @HandleAbsentArgument
 **Field:** 
 **Target:** 
 **Default Value:** 
 **Function:** 
 
-###
+### @Flags
 **Field:** 
 **Target:** 
 **Default Value:** 
 **Function:** 
 
-###
+### @Contiguous
 **Field:** 
 **Target:** 
 **Default Value:** 
 **Function:** 
 
-###
+### @
+**Field:** 
+**Target:** 
+**Default Value:** 
+**Function:** 
+
+### @MatchRegex
+**Field:** 
+**Target:** 
+**Default Value:** 
+**Function:** 
+
+### @RegisterArgumentMapper
+**Field:** 
+**Target:** 
+**Default Value:** 
+**Function:** 
+
+### @Required
+**Field:** 
+**Target:** 
+**Default Value:** 
+**Function:** 
+
+### @Type
+**Field:** 
+**Target:** 
+**Default Value:** 
+**Function:** 
+
+### @Width
 **Field:** 
 **Target:** 
 **Default Value:** 
