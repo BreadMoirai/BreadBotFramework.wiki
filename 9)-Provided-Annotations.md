@@ -1,3 +1,5 @@
+This page provides a list of annotations that have been pre-defined. Note that the behavior for any of these annotations can be overridden. 
+
 - [@MainCommand](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations#command-maincommand)  
 - [@Command](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations#command-maincommand)  
 - [@Name](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations#name)  
