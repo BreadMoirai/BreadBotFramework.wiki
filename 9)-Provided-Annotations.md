@@ -20,7 +20,7 @@ This page provides a list of annotations that have been pre-defined. Note that t
 **Field:** `String[] keys`  
 **Target:** Method  
 **Default Value:** Name of Method  
-**Function:** `command.setKeys(annotation.value());`
+**Function:** [CommandHandleBuilder#setKeys(String... key)](https://breadmoirai.github.io/BreadBotFramework/com/github/breadmoirai/breadbot/framework/CommandHandleBuilder.html#setKeys-java.lang.String...-)
 
 ### @Name
 **Field:** `String name`  
@@ -52,14 +52,14 @@ for (int i : annotation.value()) {
 ```
 
 ### @Delimiter
-**Field:**   
-**Target:**   
-**Default Value:**   
-**Function:**    
+**Field:** `String regex`; `int limit = 0`
+**Target:** Method, Class, Package
+**Default Value:** Splits on spaces unless enclosed by quotes or backticks
+**Function:** `command.setSplitRegex(annotation.regex(), annotations.limit())`
 
 ### @HandleAbsentArgument
-**Field:** 
-**Target:** 
+**Field:** `Class<? extends AbsentArgumentHandler> handler`
+**Target:** Parameter, Method, Class
 **Default Value:** 
 **Function:** 
 
