@@ -15,4 +15,4 @@ public class ExampleCommand {
 
 }
 ```
-See [Provided Annotations](https://github.com/BreadMoirai/BreadBotFramework/wiki/9)-Provided-Annotations)
+See [Provided Annotations](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations)
