@@ -2,5 +2,4 @@ How the parser here works is that it will separate arguments on white space, unl
 
 `!key arg1 arg2 "arg3 also arg3" arg 4`
 
-Prefixes are provided via an implementation of PrefixModule passed to the builder.
-Prefixes may be any length
+Prefixes are provided via an implementation of PrefixModule passed to the builder and may be any length
