@@ -1,8 +1,2 @@
-How the parser here works is that it will separate arguments on whitespace, unless it is enclosed by a pair of quotes or backticks.
-For example
+How the parser here works is that it will separate arguments on white space, unless it is enclosed by a pair of quotes or back-ticks. More specifically, will split on white space unless there is an odd number of quotes in front of it. Extra white space is ignored.
 `"!key arg1 arg2 "arg3 also arg3" arg 4"`
-is parsed to
-
-| Prefix    | "!"                                        |
-| Key | "key" |
-| Arguments | {"arg1", "arg2", "arg3 also arg3", "arg4"} |
