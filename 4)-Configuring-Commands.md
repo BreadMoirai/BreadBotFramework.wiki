@@ -34,6 +34,6 @@ breadbotBuilder.putCommandModifier(AcceptRoles.class,
                  .anyMatch(value -> value == event.getAuthorId()));
 ```
 
-    
+# @ConfigureCommand
 
-breadbotBuilder.register
+
