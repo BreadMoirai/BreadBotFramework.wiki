@@ -107,7 +107,7 @@ public class MyCommand {
         return "2";
     }
 
-    public class InnerCommand {
+    public static class InnerCommand {
     
         @MainCommand
         public String isub() {
