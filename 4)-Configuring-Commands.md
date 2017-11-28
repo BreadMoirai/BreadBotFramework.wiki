@@ -6,8 +6,8 @@ Annotations can be added to a method or class to configure its commands.
 public class ExampleCommand {
 
     @MainCommand("key")
-    @Name("execute")
-    @Group("test")
+    @Name("test")
+    @Group("testing")
     @Description("a test command")
     public String execute() {
         return "Success!";
@@ -34,6 +34,29 @@ breadbotBuilder.putCommandModifier(AcceptRoles.class,
                  .anyMatch(value -> value == event.getAuthorId()));
 ```
 
-# @ConfigureCommand
+## @ConfigureCommand
+There is an annotation provided that can be used on static methods to configure your commands
+```java
+public class ExampleCommand {
+
+    @MainCommand
+    public String execute() {
+        return "Success!";
+    }
+
+
+    @ConfigureCommand("execute")
+    public static void anyArbitraryMethodName(CommandHandleBuilder command) {
+        command.setKeys("key")
+          .setName("test")
+          .setGroup("testing")
+          .setDescription("a test command");
+    }
+
+}
+```
+If a string is not provided to `@ConfigureCommand`, the annotated method will be applied to all commands generated from that class.
+
+
 
 
