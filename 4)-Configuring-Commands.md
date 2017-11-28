@@ -16,3 +16,23 @@ public class ExampleCommand {
 }
 ```
 See [Provided Annotations](https://github.com/BreadMoirai/BreadBotFramework/wiki/9\)-Provided-Annotations)
+
+You can create your own annotations that can be used to modify your commands
+```java
+@Retention(RetentionPolicy.RUNTIME)
+@Target(ElementType.METHOD)
+public @interface AcceptRoles {
+
+    long roleIds();
+
+}
+```
+```java
+breadbotBuilder.putCommandModifier(AcceptRoles.class, 
+  (acceptRoles, commandBuilder) -> commandBuilder.addPreprocessorPredicate("accept_roles",
+    (event) -> Arrays.stream(acceptRoles.roleIds()).anyMatch(value -> value == event.getAuthorId()));
+```
+
+    
+
+breadbotBuilder.register
