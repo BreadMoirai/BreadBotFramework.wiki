@@ -30,7 +30,8 @@ public @interface AcceptRoles {
 ```java
 breadbotBuilder.putCommandModifier(AcceptRoles.class, 
   (acceptRoles, commandBuilder) -> commandBuilder.addPreprocessorPredicate("accept_roles",
-    (event) -> Arrays.stream(acceptRoles.roleIds()).anyMatch(value -> value == event.getAuthorId()));
+    (event) -> Arrays.stream(acceptRoles.roleIds())
+                 .anyMatch(value -> value == event.getAuthorId()));
 ```
 
     
