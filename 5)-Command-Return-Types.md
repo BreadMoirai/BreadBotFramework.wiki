@@ -10,4 +10,4 @@ public Member example(CommandEvent event) {
 }
 ```
 
-You can find predefined return types 
+You can find predefined return types [here](https://github.com/BreadMoirai/BreadBotFramework/blob/master/src/main/java/com/github/breadmoirai/breadbot/framework/defaults/DefaultCommandParameters.java).
