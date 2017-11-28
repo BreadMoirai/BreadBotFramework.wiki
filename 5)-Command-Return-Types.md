@@ -1,12 +1,12 @@
 When defining a method for a command, any return type may be declared.
 ```java
 breadbotBuilder.registerResultHandler(Member.class, 
-    (command, event, result) -> event.replyFormat("%s is a member.", result));
+    (command, event, result) -> event.replyFormat("Who is %s.", result));
 ```
 ```java
-@MainCommand
-public Member whois(Member member) {
-    return member;
+@MainCommand("whoami?")
+public Member example(CommandEvent event) {
+    return event.getMember();
 }
 ```
 
