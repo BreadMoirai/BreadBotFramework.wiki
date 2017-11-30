@@ -8,6 +8,10 @@ Know that using primitives as a parameter incurs the overhead of boxing it and u
 ```java
 @Command
 public void count(CommandEvent event, @Type(int.class) CommandArgument arg) {
+    //@Type should only be used on `CommandArgument` parameters.
+    //The annotation retrieves the parser and tests the argument
+    //Which in this case is CommandArgument#
+
     if (arg == null) {
         event.reply("Please provide a valid number");
         return;
