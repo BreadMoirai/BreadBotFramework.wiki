@@ -8,12 +8,27 @@ Know that using primitives as a parameter incurs the overhead of boxing it and u
 ```java
 @Command
 public void count(CommandEvent event, @Type(int.class) CommandArgument arg) {
-   \\arg::parseInt is guaranteed to not throw a NumberFormatException and is a valid int
-   for (int i = 1; i <= arg.parseInt(); i++) {
-      event.replyAfter
+    if (arg == null) {
+        event.reply("Please provide a valid number");
+        return;
+    }
+
+    \\arg::parseInt is guaranteed to not throw a NumberFormatException and is a valid int
+    int value = arg.parseInt();
+
+    if (value < 1) {
+        event.reply("Please provide a positive number");
+        return;
+    }
+
+    for (int i = 1; i <= value; i++) {
+        event.reply(String.valueOf(i))
+            .after(i, TimeUnit.SECONDS);
+    } 
 }
 ```
-## Simple Example
+
+## Example 1
 ```java
 breadbotBuilder.registerArgumentMapperSimple(Matcher.class, 
 ...
