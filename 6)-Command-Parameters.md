@@ -38,13 +38,16 @@ Take the following method declaration
 @Command("c")
 public void myCommand(String quote, String author, Integer age) {...}
 ```
-Here are some examples.
+Here is some example input.
 ```
 
 "!c The path is short" Randy 13" -> quote="The path is short", author="Randy", age=13. 
 "!c The path is short Randy 13"  -> quote="The",               author="path",  age=13. 
 "!c Randy 13 "The path is short" -> quote="Randy",             author="13",    age=null. 
 ```
+
+### Width
+Each parameter has a default width of 1 meaning that they will consume exactly 1 token. 
 ## Example 1
 ```java
 breadbotBuilder.registerArgumentMapperSimple(Matcher.class, 
