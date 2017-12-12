@@ -42,7 +42,7 @@ Here are some examples.
 ```
 
 "!c The path is short" Randy 13" -> quote="The path is short", author="Randy", age=13. 
-"!c The path is short Randy 13" ->  quote="The",               author="path",  age=13. 
+"!c The path is short Randy 13"  -> quote="The",               author="path",  age=13. 
 "!c Randy 13 "The path is short" -> quote="Randy",             author="13",    age=null. 
 ```
 ## Example 1
