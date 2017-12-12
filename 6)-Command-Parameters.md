@@ -35,12 +35,16 @@ public void count(CommandEvent event, @Type(int.class) CommandArgument arg) {
 The parameters in a method are mapped from the first parameter to the last parameter. If one parameter is mapped from a substring in the input, that substring is considered consumed and unavailable for the next parameters.   
 Take the following method declaration
 ```java
+@Command("c")
 public void myCommand(String quote, String author, Integer age) {...}
 ```
-`"The path is short" Randy 13` -> `quote="The path is short"`, `author="Randy"`, `age=13`. 
-`The path is short Randy 13` -> `quote="The"`, `author="path"`, `age=13`. 
-`Randy 13 "The path is short"` -> `quote="Randy"`, `author="13"`, `age=null`. 
+Here are some examples.
+```
 
+"!c The path is short" Randy 13" -> quote="The path is short", author="Randy", age=13. 
+"!c The path is short Randy 13" ->  quote="The",               author="path",  age=13. 
+"!c Randy 13 "The path is short" -> quote="Randy",             author="13",    age=null. 
+```
 ## Example 1
 ```java
 breadbotBuilder.registerArgumentMapperSimple(Matcher.class, 
