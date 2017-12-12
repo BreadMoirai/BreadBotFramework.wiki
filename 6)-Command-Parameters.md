@@ -31,12 +31,17 @@ public void count(CommandEvent event, @Type(int.class) CommandArgument arg) {
     } 
 }
 ```
+## Parameters
+The parameters in a method are mapped from the first parameter to the last parameter. If one parameter is mapped from a substring in the input, that substring is considered consumed and unavailable for the next parameters.   
+Take the following method declaration
+```java
+public void myCommand(String tag, String quote, String author) {...}
+```
 
 ## Example 1
 ```java
 breadbotBuilder.registerArgumentMapperSimple(Matcher.class, 
 ...
-
 @Command
 public void test(
 ```
