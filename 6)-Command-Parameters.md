@@ -48,6 +48,12 @@ Here is some example input.
 
 ### Width
 Each parameter has a default width of 1 meaning that they will consume exactly 1 token. 
+If the width is set to a positive number, it will consume exactly that many number of tokens otherwise it is set to null.
+If the width is set to 0, It will try all combination of contiguous tokens until it matches.
+If the width is set to a negative number, It will only try the largest combination of contiguous tokens. 
+
+### Index
+
 ## Example 1
 ```java
 breadbotBuilder.registerArgumentMapperSimple(Matcher.class, 
