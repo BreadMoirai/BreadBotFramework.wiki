@@ -64,11 +64,12 @@ If a command requires a parameter in order to execute, you can do `CommandParame
 @Command("ex")
 @Name("example")
 public String exampleCommand(@Required @Index(-1) Integer lint,
-                             @Width(0) String start, 
-                             @Index(3) String third) {
+                             @Index(3) String third,                             
+                             @Width(0) String start) {
   return "lint=" + lint +
-         ", start=" + start +
-         ", third=" + third;
+         ", third=" + third +
+         ", start=" + start;
+         
 }
 
 @ConfigureCommand("example")
@@ -79,6 +80,10 @@ public static void configureCommand(CommandHandleBuilder command) {
                            });
 }
 ```
+```
+"!ex hello 1" -> "lint=1, third=null, start=hello"
+"!ex hhel lo 3i wo 6" "lint=6, third=3i, start=hhel lo"
+"!ex is i2noi 2i4 s
 @Command
 public void test(
 ```
