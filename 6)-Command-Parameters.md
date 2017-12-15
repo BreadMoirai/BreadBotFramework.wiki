@@ -53,10 +53,25 @@ If the width is set to 0, It will try all combination of contiguous tokens until
 If the width is set to a negative number, It will only try the largest combination of contiguous tokens. 
 
 ### Index
+The index of a parameter is by default `0`. This is the default behavior where it will attempt to map the argument at each index. If the index is set, It will attempt to parse that token where the index of the first token is 0. If the index is out of bounds (larger than the number of arguments passed in the event), the parameter will be passed `null`. If the index is negative, it will count backwards from the last argument where the last argument is `-1`.
+
+### Nullable
+If a command requires a parameter in order to execute, you can do `CommandParameterBuilder#setRequired` or `@Required`. If the parameter could not be mapped from the arguments passed, the command will not be executed. If you would like to set some action to be run when an argument is missing you can use `CommandParameterBuilder#setOnAbsentArgument` which takes in a `AbsentArgumentHandler` which is a consumer that takes in the `CommandEvent` and the `CommandParameter` which was not found. There also exists an annotation `@HandleAbsentArgument` which takes in a class that extends `AbsentArgumentHandler`.
+
 
 ## Example 1
 ```java
-breadbotBuilder.registerArgumentMapperSimple(Matcher.class, 
+@Command("ex")
+@Name("example")
+public String exampleCommand(@Required @Width(-1) Integer lint,
+
+@ConfigureCommand("example")
+public static void configureCommand(CommandHandleBuilder command) {
+  command.getParameter(0)
+    .setOnAbsentArgument( (event, param) -> {
+                           event.replyFormat("Error: required [%s] but not found", param.getName())
+                           });
+}
 ...
 @Command
 public void test(
