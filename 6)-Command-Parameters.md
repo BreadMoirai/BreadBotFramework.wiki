@@ -63,16 +63,22 @@ If a command requires a parameter in order to execute, you can do `CommandParame
 ```java
 @Command("ex")
 @Name("example")
-public String exampleCommand(@Required @Width(-1) Integer lint,
+public String exampleCommand(@Required @Index(-1) Integer lint,
+                             @Width(0) String start, 
+                             @Index(3) String third) {
+  return "lint=" + lint +
+         ", start=" + start +
+         ", third=" + third;
+}
 
 @ConfigureCommand("example")
 public static void configureCommand(CommandHandleBuilder command) {
   command.getParameter(0)
     .setOnAbsentArgument( (event, param) -> {
-                           event.replyFormat("Error: required [%s] but not found", param.getName())
+            event.replyFormat("Error: required [%s] but not found", param.getName())
                            });
 }
-...
+```
 @Command
 public void test(
 ```
