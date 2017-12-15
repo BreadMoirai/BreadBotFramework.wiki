@@ -81,9 +81,9 @@ public static void configureCommand(CommandHandleBuilder command) {
 }
 ```
 ```
-"!ex hello 1" -> "lint=1, third=null, start=hello"
-"!ex hhel lo 3i wo 6" "lint=6, third=3i, start=hhel lo"
-"!ex is i2noi 2i4 s
+"!ex hello 1"         -> "lint=1, third=null, start=hello"
+"!ex hhel lo 3i wo 6" -> "lint=6, third=3i, start=hhel lo"
+"!ex is i2noi 2i4 sz" -> "Error: required [
 @Command
 public void test(
 ```
