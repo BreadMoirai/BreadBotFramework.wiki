@@ -17,7 +17,7 @@ public void count(CommandEvent event, @Type(int.class) CommandArgument arg) {
         return;
     }
 
-    \\arg::parseInt is guaranteed to not throw a NumberFormatException and is a valid int
+    //arg::parseInt is guaranteed to not throw a NumberFormatException and is a valid int
     int value = arg.parseInt();
 
     if (value < 1) {
