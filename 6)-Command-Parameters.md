@@ -59,7 +59,7 @@ The index of a parameter is by default `0`. This is the default behavior where i
 If a command requires a parameter in order to execute, you can do `CommandParameterBuilder#setRequired` or `@Required`. If the parameter could not be mapped from the arguments passed, the command will not be executed. If you would like to set some action to be run when an argument is missing you can use `CommandParameterBuilder#setOnAbsentArgument` which takes in a `AbsentArgumentHandler` which is a consumer that takes in the `CommandEvent` and the `CommandParameter` which was not found. There also exists an annotation `@HandleAbsentArgument` which takes in a class that extends `AbsentArgumentHandler`.
 
 
-## Example 1
+## Example
 ```java
 @Command("ex")
 @Name("example")
@@ -84,9 +84,4 @@ public static void configureCommand(CommandHandleBuilder command) {
 "!ex hello 1"         -> "lint=1, third=null, start=hello"
 "!ex hhel lo 3i wo 6" -> "lint=6, third=3i, start=hhel lo"
 "!ex is i2noi 2i4 sz" -> "Error: required [
-@Command
-public void test(
 ```
-
-Here is a compli. We are gonna add a `Matcher` as a parameter that is paired with a `@Pattern` annotation.
-
