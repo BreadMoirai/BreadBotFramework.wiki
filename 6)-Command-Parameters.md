@@ -76,8 +76,7 @@ public String exampleCommand(@Required @Index(-1) Integer lint,
 public static void configureCommand(CommandHandleBuilder command) {
   command.getParameter(0)
     .setOnAbsentArgument( (event, param) -> {
-            event.replyFormat("Error: required [%s] but not found", param.getName())
-                           });
+        event.replyFormat("Error: required [%s] but not found", param.getName())});
 }
 ```
 ```
