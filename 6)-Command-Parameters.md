@@ -122,10 +122,9 @@ public class MathCommand {
   @Description("This command can only use the 4 basic operators" + 
                "and evaluates expressions left to right" +
                "disregarding any order of operations")
-  public void math(CommandEvent event, Deque<Double> operands, Deque<Operator> operators) {
+  public String math(CommandEvent event, Deque<Double> operands, Deque<Operator> operators) {
     if (operands.size() != operators.size() + 1) {
-      event.reply("invalid");
-      return;
+      return "invalid";
     } else {
       while (!operators.isEmpty()) {
         Double op1 = operands.pop();
@@ -134,7 +133,7 @@ public class MathCommand {
         operands.push(o.calculate(op1, op2));
       }
     }
-    event.reply(String.valueOf(operands.pop()));
+    return String.valueOf(operands.pop());
   }
 
   public static abstract class Operator {
