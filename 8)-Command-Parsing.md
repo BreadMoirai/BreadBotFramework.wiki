@@ -4,3 +4,4 @@ How the parser here works is that it will separate arguments on white space, unl
 
 Prefixes are provided via an implementation of PrefixModule passed to the builder and may be any length
 - [ ] A new custom, replacable parser will be implemented instead of using regex
+- [ ] Per command parsing
