@@ -97,7 +97,8 @@ Supported Collection Types
 - Stream
 - List
 - Queue
-- Deque  
+- Deque
+  
 How a collection works is that it's generic parameter is used to map as many arguments as possible.
 Specifying the contiguous property specifies whether the arguments must be adjacent to one another.
 ```java
