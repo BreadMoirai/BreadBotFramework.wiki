@@ -88,8 +88,9 @@ public static void configureCommand(CommandHandleBuilder command) {
 "!ex is i2noi 2i4 sz" -> "Error: required [lint] but not found"
 ```
 > When using Gradle, you can use -parameters with the following
-> tasks.withType(JavaCompile) {
->    options.compilerArgs << '-parameters'
-> }
-
+```gradle
+tasks.withType(JavaCompile) {
+   options.compilerArgs << '-parameters'
+}
+```
 # Custom Parameters
