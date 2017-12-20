@@ -119,7 +119,9 @@ BreadBotClient bread = new BreadBotClientBuilder()
 public class MathCommand {
 
   @MainCommand
-  @Description("This command can only use the 4 basic operators and evaluates expressions left to right disregarding any order of operations")
+  @Description("This command can only use the 4 basic operators" + 
+               "and evaluates expressions left to right" +
+               "disregarding any order of operations")
   public void math(CommandEvent event, Deque<Double> operands, Deque<Operator> operators) {
     if (operands.size() != operators.size() + 1) {
       event.reply("invalid");
