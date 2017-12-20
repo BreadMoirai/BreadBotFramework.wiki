@@ -84,7 +84,7 @@ public static void configureCommand(CommandHandleBuilder command) {
 "!ex hello 1"         -> "lint=1, third=null, start=hello"
 "!ex hhel lo 3i wo 6" -> "lint=6, third=3i, start=hhel lo"
 "!ex is i2noi 2i4 sz" -> "Error: required [arg0] but not found"
-//with '-parameters'
+//using 'javac -parameters'
 "!ex is i2noi 2i4 sz" -> "Error: required [lint] but not found"
 ```
 > When using Gradle, you can use -parameters with the following
@@ -94,3 +94,24 @@ tasks.withType(JavaCompile) {
 }
 ```
 # Custom Parameters
+Here is an example.
+```java
+BreadBotClient bread = new BreadBotClientBuilder()
+  .registerParameterTypeFlagless(
+     MathCommand.Operator.class,
+     null,
+     arg -> {
+       switch (arg.getArgument()) {
+         case "+":
+           return new MathCommand.AddOperator();
+         case "-":
+           return new MathCommand.SubtractOperator();
+         case "/":
+           return new MathCommand.DivideOperator();
+         case "*":
+           return new MathCommand.MultiplyOperator();
+         default:
+            throw new RuntimeException();
+       }
+     })
+```
