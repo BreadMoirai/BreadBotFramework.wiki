@@ -114,9 +114,9 @@ Here is an example.
 ```java
 BreadBotClient bread = new BreadBotClientBuilder()
   .registerParameterTypeFlagless(
-     MathCommand.Operator.class, \\type
-     null, \\optional predicate to test for type
-     arg -> { \\mapper
+     MathCommand.Operator.class, //type
+     null, //optional predicate to test for type
+     arg -> { //mapper
        switch (arg.getArgument()) {
          case "+":
            return new MathCommand.AddOperator();
