@@ -92,6 +92,23 @@ tasks.withType(JavaCompile) {
    options.compilerArgs << '-parameters'
 }
 ```
+## Collections
+Supported Collection Types
+- Stream
+- List
+- Queue
+- Deque
+How a collection works is that it's generic parameter is used to map as many arguments as possible.
+Specifying the contiguous property specifies whether the arguments must be adjacent to one another.
+```java
+public void test(List<Integer> ints, List<String> strings) {...}
+
+"a b 3 d e 5" -> ints={3, 5}, strings={"a", "b", "d", "e"}
+//where ints is contiguous
+              -> ints={3}, strings={"a", "b", "d", "e", "5"}
+//where strings is contiguous
+              -> ints={3, 5}, strings={"a", "b"}
+```
 # Custom Parameters
 Here is an example.
 ```java
@@ -122,7 +139,9 @@ public class MathCommand {
   @Description("This command can only use the 4 basic operators" + 
                "and evaluates expressions left to right" +
                "disregarding any order of operations")
-  public String math(CommandEvent event, Deque<Double> operands, Deque<Operator> operators) {
+  public String math(CommandEvent event, 
+                     Deque<Double> operands,
+                     Deque<Operator> operators) {
     if (operands.size() != operators.size() + 1) {
       return "invalid";
     } else {
