@@ -84,8 +84,12 @@ public static void configureCommand(CommandHandleBuilder command) {
 "!ex hello 1"         -> "lint=1, third=null, start=hello"
 "!ex hhel lo 3i wo 6" -> "lint=6, third=3i, start=hhel lo"
 "!ex is i2noi 2i4 sz" -> "Error: required [arg0] but not found"
-//by passing '-parameters' to javac it would change to "Error: required [lint] but not found"
-
+//with '-parameters'
+"!ex is i2noi 2i4 sz" -> "Error: required [lint] but not found"
 ```
+> When using Gradle, you can use -parameters with the following
+> tasks.withType(JavaCompile) {
+>    options.compilerArgs << '-parameters'
+> }
 
 # Custom Parameters
