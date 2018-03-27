@@ -58,6 +58,51 @@ public class ExampleCommand {
 ```
 If a string is not provided to `@ConfigureCommand`, the annotated method will be applied to all commands generated from that class.
 
+# Custom Annotations
+Aside from using provided annotations, you can create your own annotations.
 
+For example, we will create a `@WhitelistOnly` annotation that allows certain commands to only be executed by certain users.
+### Defining the Annotation
+```java
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+import com.github.breadmoirai.breadbot.framework.annotation.InheritedProperty;
 
+@Retention(RetentionPolicy.RUNTIME)
+@Target({ElementType.METHOD, ElementType.Type})
+@InheritedProperty
+public @interface WhitelistOnly {
+
+    /**
+      * The name of the whitelist to check against.
+      */
+    String listName();
+
+}
+```
+The `@InheritedProperty` indicates that the annotation can be applied to a class and if so, it will apply to all commands contained within that class. Note that the annotation will not apply to sub-commands if they are in a different class. If the annotation is repeated on a method or an inner class, that annotation will override the one on the outer class.
+### Applying annotation to a command
+```java
+public class WowCommand {
+    
+    @Command
+    @WhitelistOnly("beta-testers")
+    public void doingSomethingNewAndExciting(...) {...}
+
+}
+```
+
+### Defining the annotation behavior
+We assume that there is some data structure already in place that contains the whitelists which can be obtained via `#getWhitelist(String whitelistName)`.
+```java
+builder = new BreadBotBuilder();
+builder.bindCommandModifier(WhitelistOnly.class, (annotation, command) -> {
+    WhiteList whitelist = getWhitelist(annotation.listName());
+    command.addPreprocessorPredicate("whitelist", event -> whitelist.contains(event.getAuthor()));
+    });
+// Now all we need to do is just add the command
+builder.addCommand(WowCommand::new);
+```
 
