@@ -1,7 +1,7 @@
 Aside from configuring the options by directly using the command builder, there are other options available.
 
 Annotations can be added to a method or class to configure its commands.
-
+The order in which each annotation's configuration is applied to the object is indeterminable and should not be relied upon.
 ```java
 public class ExampleCommand {
 
@@ -36,6 +36,7 @@ breadbotBuilder.putCommandModifier(AcceptRoles.class,
 
 ## @ConfigureCommand
 There is an annotation provided that can be used on static methods to configure your commands
+This annotation is given special treatment in that it is executed after all other annotation modifiers have been applied.
 ```java
 public class ExampleCommand {
 
