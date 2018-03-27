@@ -1,8 +1,17 @@
+The preferred way of adding commands is via a supplier and the BreadBotBuilder#addCommand method.
+```java
+builder = new BreadBotBuilder();
+...
+builder.addCommand(MyCommand::new);
+```
+When a command is added using its class such as `builder.addCommand(MyCommand.class)` the constructor is accessed through reflection. Thus, it is more efficient to provide direct access to the default constructor via `MyCommand::new`.
+
 ### Adding Commands with a `Consumer`
 Commands can be created from a `Consumer<CommandEvent>`.
 ```java
 builder.addCommand(event -> event.reply("123"), command -> command.setKeys("test"));
 ```
+
 ### Adding Commands with a `Class`
 ```java
 public class TestCommand {
@@ -21,7 +30,9 @@ Here we register a command using it's class. In order to create a command from a
 
 Note that each time the command is called by a user, the class is instantiated each time. If you would like to only use 1 instance of the class, you can either [register the command with an object](https://github.com/BreadMoirai/BreadBotFramework/wiki/03)-Adding-Commands#adding-commands-with-an-object). or set the persistence field of the commandbuilder to `true` 
 ```java
-builder.createCommand(Test.class).setPersistent(true);
+builder.createCommand(TestCommand.class).setPersistent(true);
+// or
+builder.createCommand(new TestCommand());
 ```
 
 ### Adding Commands with a `Supplier`
@@ -35,6 +46,13 @@ The supplier will be invoked once to set the default values of builder and invok
 Commands can be registered with an Object. The difference here is that the Object is reused each time the command is called.
 ```java
 builder.addCommand(new TestCommand());
+```
+
+### Bulk Adding Commands
+Each method has a bulk add option that accepts a collection of those objects.  
+One other way of adding commands is to provide the package in which the command classes are located in via `BreadBotBuilder#addCommands(String packageName)`. This will scan all the classes in that package for a public concrete class that contains any methods annotated with `@Command` or `@MainCommand`.
+```java
+builder.addCommands("com.github.breadmoirai.testbot.commands");
 ```
 
 ## `addCommand()` vs `CreateCommand()`
@@ -122,6 +140,9 @@ public class MyCommand {
     }
    
 }
+```
+```java
+builder.addCommand(MyCommand::new)
 ```
 The class above results in the following.
 
