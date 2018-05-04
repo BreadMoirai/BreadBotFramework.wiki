@@ -8,7 +8,7 @@ Here are some quick examples to get you started. See the following pages for mor
 BreadBotClientBuilder builder = new BreadBotClientBuilder();
 
 //adding the command
-builder.addCommand(event -> event.reply("pong"), command -> command.setKeys("ping"));
+builder.addCommand(event -> event.send("pong"), command -> command.setKeys("ping"));
 
 //building the command client
 BreadBotClient client = builder.build();
@@ -25,7 +25,7 @@ public class PingPong {
    
     @MainCommand
     public void ping(CommandEvent event) {
-       event.reply("pong");
+       event.send("pong");
     }
 
 }
